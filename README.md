@@ -4,6 +4,7 @@ A research-oriented Python implementation of:
 
 > H. Pourali, S. Hashemian, E. Ardeshir-Larijani,  
 > *List-Decodable Regression via Expander Sketching*, arXiv:2511.22524.
+📄 **Preprint:** https://arxiv.org/abs/2511.22524
 
 The goal is to provide:
 
